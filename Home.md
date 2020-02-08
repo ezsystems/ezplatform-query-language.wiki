@@ -14,3 +14,10 @@ SELECT <CONTENT|CONTENT INFO|LOCATION>
     [LIMIT offset]
     [OFFSET limit]
 ```
+
+#### Supported criteria
+
+#### Supported sort clauses
+
+
+
