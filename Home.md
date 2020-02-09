@@ -8,5 +8,5 @@ EZQL is domain-specific language for managing data held in a eZ Platform reposit
 ## Usage
 
 1. [EZQL QueryType](https://github.com/ezsystems/ezplatform-query-language/wiki/EZQL-QueryType)
-2. PAPI
+2. [Public PHP API](https://github.com/ezsystems/ezplatform-query-language/wiki/Public-PHP-API)
 
