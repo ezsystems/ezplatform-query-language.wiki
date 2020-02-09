@@ -53,6 +53,26 @@ Negated `IS MAIN LOCATION` criterion
 SELECT LOCATION FILTER BY IS NOT MAIN LOCATION
 ```
 
+### `IS VISIBLE`
+
+Matches visible content/locations. See https://doc.ezplatform.com/en/master/guide/search/criteria_reference/visibility_criterion/
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY IS VISIBLE
+```
+
+### `IS HIDDEN`
+
+Matches hidden content/locations. See https://doc.ezplatform.com/en/master/guide/search/criteria_reference/visibility_criterion/
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY IS HIDDEN
+```
+
 ### `FIELD <field> IS EMPTY`
 
 See https://doc.ezplatform.com/en/master/guide/search/criteria_reference/isfieldempty_criterion/
@@ -137,6 +157,38 @@ SELECT CONTENT QUERY FULLTEXT "Lorem ipsum dolor"
 
 ```
 SELECT CONTENT QUERY FULLTEXT "Lorem ipsum dolor" FUZZINESS 0.5 BOOST title^2, short_title^1.5
+```
+
+### `OWNER <operator> <value>`
+
+Matches content based on its owner. See https://doc.ezplatform.com/en/master/guide/search/criteria_reference/usermetadata_criterion/
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY OWNER = :owner 
+```
+
+### `GROUP <operator> <value>`
+
+Matches content based on group. See https://doc.ezplatform.com/en/master/guide/search/criteria_reference/usermetadata_criterion/
+
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY GROUP = :group
+```
+
+### `MODIFIER <operator> <value>`
+
+Matches content based on modifier. See https://doc.ezplatform.com/en/master/guide/search/criteria_reference/usermetadata_criterion/
+
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY MODIFIER = :modifier
 ```
 
 ### Sort expression
