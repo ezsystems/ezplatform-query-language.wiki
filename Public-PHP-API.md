@@ -1,4 +1,6 @@
-`EZQL` service allows you to use EZQL statements in your PHP code.
+`EzSystems\EzPlatformQueryLanguage\API\Repository\EZQL` service allows you to execute EZQL statements in your PHP code.
+
+## API
 
 ```php
 interface EZQL
