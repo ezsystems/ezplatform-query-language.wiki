@@ -2,8 +2,9 @@ EZQL is domain-specific language for managing data held in a eZ Platform reposit
 
 ## Language reference
 
-1. [Data Manipulation Statements](https://github.com/ezsystems/ezplatform-query-language/wiki/Data-Manipulation-Statements)
-2. Data Definition Statements
+1. [Language structure](https://github.com/ezsystems/ezplatform-query-language/wiki/Language-structure)
+2. [Data Manipulation Statements](https://github.com/ezsystems/ezplatform-query-language/wiki/Data-Manipulation-Statements)
+3. Data Definition Statements
 
 ## Usage
 
