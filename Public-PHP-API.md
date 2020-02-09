@@ -1,6 +1,11 @@
 `EzSystems\EzPlatformQueryLanguage\API\Repository\EZQL` service allows you to execute EZQL statements in your PHP code using API simlar to e.g. `PDO`:
 
 ```php
+namespace EzSystems\EzPlatformQueryLanguage\API\Repository;
+
+use eZ\Publish\API\Repository\Values\Content\Search\SearchResult;
+use EzSystems\EzPlatformQueryLanguage\API\Repository\EZQL\EZQLStatement;
+
 interface EZQL
 {
     /**
