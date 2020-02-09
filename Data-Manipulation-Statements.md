@@ -13,9 +13,36 @@ SELECT <CONTENT|CONTENT INFO|LOCATION>
 
 ### Criteria expression
 
+### `MATCH ALL`
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY MATCH ALL
+```
+
+### `MATCH NONE`
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY MATCH NONE
+```
+
+### `IS MAIN LOCATION`
+
+### `IS NOT MAIN LOCATION`
+
+### ``
+
+### ``
+
+### ``
+### ``
+
 | Criterion                                                                           | Example                                               |
 |-------------------------------------------------------------------------------------|-------------------------------------------------------|
-| `MATCH ALL`                                                                         | `SELECT CONTENT FILTER BY MATCH ALL`                  |
+| `MATCH ALL`                                                                         |                   |
 | `MATCH NONE`                                                                        | `SELECT CONTENT FILTER BY MATCH NONE`                 |
 | `IS MAIN LOCATION`                                                                  | `SELECT LOCATION FILTER BY IS MAIN LOCATION`          |
 | `IS NOT MAIN LOCATION`                                                              | `SELECT LOCATION FILTER BY IS NOT MAIN LOCATION`      |
