@@ -31,29 +31,83 @@ SELECT CONTENT FILTER BY MATCH NONE
 
 ### `IS MAIN LOCATION`
 
+#### Usage example
+
+```
+SELECT LOCATION FILTER BY IS MAIN LOCATION
+```
+
 ### `IS NOT MAIN LOCATION`
 
-### ``
+#### Usage example
 
-### ``
+```
+SELECT LOCATION FILTER BY IS NOT MAIN LOCATION
+```
 
-### ``
-### ``
+### `FIELD <field> IS EMPTY`
 
-| Criterion                                                                           | Example                                               |
-|-------------------------------------------------------------------------------------|-------------------------------------------------------|
-| `MATCH ALL`                                                                         |                   |
-| `MATCH NONE`                                                                        | `SELECT CONTENT FILTER BY MATCH NONE`                 |
-| `IS MAIN LOCATION`                                                                  | `SELECT LOCATION FILTER BY IS MAIN LOCATION`          |
-| `IS NOT MAIN LOCATION`                                                              | `SELECT LOCATION FILTER BY IS NOT MAIN LOCATION`      |
-| `FIELD <field> IS EMPTY`                                                            | `SELECT CONTENT FILTER BY FIELD title IS EMPTY`       |
-| `FIELD <field> IS NOT EMPTY`                                                        | `SELECT CONTENT FILTER BY FIELD title IS NOT EMPTY`   |
-| `FIELD <field> <operator> <value>`                                                  | `SELECT CONTENT FILTER BY FIELD author = :author`     |
-| `FIELD RELATION <field> <operator> <value>`                                         | `SELECT CONTENT FILTER BY FIELD RELATION IN :ids`     |
-| `LOCATION PRIORITY <operator> <value>`                                              | `SELECT LOCATION FILTER BY LOCATION PRIORITY >= 1000` |
-| `CREATED <operator> <value>`                                                        | `SELECT CONTENT FILTER BY CREATED < :timestamp`       |
-| `MODIFIED <operator> <value>`                                                       | `SELECT CONTENT FILTER BY MODIFIED >= :timestamp`     |
-| `FULLTEXT <value> [FUZZINESS <value>] [BOOST <field>=<value> (, <field>=<value>)*]` | `SELECT CONTENT QUERY FULLTEXT "Lorem ipsum dolor"`   |
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY FIELD title IS EMPTY
+```
+
+### `FIELD <field> IS NOT EMPTY`
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY FIELD title IS NOT EMPTY
+```
+
+### `FIELD <field> <operator> <value>`
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY FIELD author = :author
+```
+
+### `FIELD RELATION <field> <operator> <value>`
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY FIELD RELATION IN :ids
+```
+
+### `LOCATION PRIORITY <operator> <value>`
+
+#### Usage example
+
+```
+SELECT LOCATION FILTER BY LOCATION PRIORITY >= 1000
+```
+
+### `CREATED <operator> <value>`
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY CREATED < :timestamp
+```
+
+### `MODIFIED <operator> <value>`
+
+#### Usage example
+
+```
+SELECT CONTENT FILTER BY MODIFIED >= :timestamp
+```
+
+### `FULLTEXT <value> [FUZZINESS <value>] [BOOST <field>=<value> (, <field>=<value>)*]`
+
+#### Usage example
+
+```
+SELECT CONTENT QUERY FULLTEXT "Lorem ipsum dolor"
+```
 
 ### Sort expression
 
