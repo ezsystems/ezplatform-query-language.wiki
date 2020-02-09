@@ -26,4 +26,5 @@ ezplatform:
 
 ## Example 2: Content query field type
 
+[[/images/cqft-config.png|Content query field type]]
 
