@@ -1,6 +1,17 @@
 EZQL Statements could be used with [Query Controller](https://doc.ezplatform.com/en/latest/guide/controllers/#query-controller) or [Content query field type](https://doc.ezplatform.com/en/latest/guide/displaying_children_of_a_content_item/#using-the-content-query-field-type) thanks to build-in `EZQL` Query Type. 
 
-## Example 1: View configuration
+## Parameters
+
+`EZQL` Query Type accept the following parameters:
+
+| Name   | Required | Description                 |
+|--------|----------|-----------------------------|
+| `ezql` | yes      | `EZQL` statement to execute |
+| `bind` | no       | Parameters values to bind   |
+
+## Usage examples
+
+### View configuration
 
 ```yaml
 ezplatform:
@@ -24,7 +35,7 @@ ezplatform:
                                 assign_results_to: items
 ```
 
-## Example 2: Content query field type
+### Content query field type
 
 [[/images/cqft-config.png|Content query field type]]
 
