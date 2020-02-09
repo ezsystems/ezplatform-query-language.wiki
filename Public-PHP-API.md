@@ -39,13 +39,8 @@ interface EZQL
 ### Using `prepare` method
 
 ```php
-$query = <<<EZQL
-    SELECT CONTENT INFO
-        FILTER BY ContentTypeIdentifier IN :identifiers
-        ORDER BY ContentName ASC 
-        LIMIT :limit 
-        OFFSET :offset
-EZQL;
+$query = "SELECT CONTENT INFO FILTER BY ContentTypeIdentifier IN :identifiers 
+    ORDER BY ContentName ASC LIMIT :limit OFFSET :offset"
 
 // 1. Prepare EZQL statatment 
 $stmt = $this->ezql->prepare($query);
