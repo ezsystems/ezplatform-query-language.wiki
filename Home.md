@@ -12,6 +12,6 @@ EZQL is domain-specific language for managing data held in a eZ Platform reposit
 
 ## Extension points
 
-1. Custom criterions
+1. Custom criteria
 2. Custom sort clouses
 
