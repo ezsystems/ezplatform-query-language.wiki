@@ -60,7 +60,7 @@ foreach ($stmt->execute() as $result) {
 
 ### Using `find` method
 
-`EzSystems\EzPlatformQueryLanguage\API\Repository\EZQL::find` method allows you to prepare statment, bind parameters and execute statment in one call. 
+`EzSystems\EzPlatformQueryLanguage\API\Repository\EZQL::find` method allows you to prepare statement, bind parameters and execute statement in one call. 
 
 ```php
 $query = "SELECT CONTENT INFO FILTER BY ContentTypeIdentifier IN :identifiers 
