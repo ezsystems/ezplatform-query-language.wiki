@@ -2,7 +2,7 @@ EZQL Statements could be used with [Query Controller](https://doc.ezplatform.com
 
 ## Parameters
 
-`EZQL` Query Type accept the following parameters:
+`EZQL` Query Type accepts the following parameters:
 
 | Name   | Required | Description                 |
 |--------|----------|-----------------------------|
