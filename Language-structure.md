@@ -63,21 +63,21 @@ Values ranges are specified using the `a..b` syntax. For example:
 1..10
 ```
 
-In PHP equivalent of the example above is `[1, 10]`
+In PHP equivalent of the above example is `[1, 10]`
 
 ### List 
 
-List are represented using values separated with comma within parentheses.For example:
+Lists are represented using values separated with comma within parentheses. For example:
 
 ```
 (1, 2, 3, 5, 7, 11, 13)
 ```
 
-In PHP equivalent of the example above is `[1, 2, 3, 5, 7, 11, 13]`
+In PHP equivalent of the above example is `[1, 2, 3, 5, 7, 11, 13]`
 
 ## Parameters
 
-Parameters are values which will be bound during query execution. Parameter is specified using an identifier (lower/upper case letter or `_`  followed by any lower/upper case letter, digit or `_`) prefixed with colon character (`:`)
+Parameters are values, which will be bound during query execution. Parameter is specified using an identifier (lower/upper case letter or `_`  followed by any lower/upper case letter, digit or `_`) prefixed with colon character (`:`)
 
 ```
 :parent_location_id
