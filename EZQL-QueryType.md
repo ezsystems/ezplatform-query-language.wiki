@@ -35,7 +35,7 @@ ezplatform:
                                 assign_results_to: items
 ```
 
-### Content query field type
+### Content query Field Type
 
 [[/images/cqft-config.png|Content query field type]]
 
