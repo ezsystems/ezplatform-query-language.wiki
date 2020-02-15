@@ -144,9 +144,9 @@ Matches content based on one of the modification date. See https://doc.ezplatfor
 SELECT CONTENT FILTER BY MODIFIED >= :timestamp
 ```
 
-See https://doc.ezplatform.com/en/latest/guide/search/criteria_reference/fulltext_criterion/
-
 ### `FULLTEXT <value> [FUZZINESS <value>] [BOOST <field>^<value> (, <field>^<value>)*]`
+
+See https://doc.ezplatform.com/en/latest/guide/search/criteria_reference/fulltext_criterion/
 
 #### Usage example
 
